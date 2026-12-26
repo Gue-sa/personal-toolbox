@@ -2,7 +2,7 @@
 
 ## SSH
 
-### Establish connection
+### Establishing a connection
 
 ```python
 s = ssh(host="...", port=..., user="...", password="...", ignore_config=True)
@@ -10,7 +10,7 @@ s = ssh(host="...", port=..., user="...", password="...", ignore_config=True)
 
 ## GDB
 
-### Debug a process with API using tmux
+### Debugging a process with API using tmux
 
 ```python
 context.terminal = ["tmux", "splitw", "-h"]
@@ -27,7 +27,7 @@ p = process("<target>")
 io = gdb.debug(p, gdbscript="""...""", env={"SHELL": "/bin/sh"}, aslr=False|True, api=True)
 ```
 
-### Get a register value as an int (eg. for RBP)
+### Getting a register value as an int (eg. for RBP)
 
 ```python
 rbp = int(str(io.gdb.parse_and_eval("$rbp")), 16)
