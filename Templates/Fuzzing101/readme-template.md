@@ -1,3 +1,5 @@
+*Template v1*
+
 # Fuzzing101 - Exercise [NUMBER] - [TARGET]
 
 ## Overview
