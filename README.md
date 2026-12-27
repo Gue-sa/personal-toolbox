@@ -6,7 +6,9 @@ Kind of a cheatsheet. These are useful for me, maybe they will be for you too.
 
 Some templates to get a head start.
 
-- Nothing here (for the moment)
+### Fuzzing101
+
+- [README.md template](Templates/Fuzzing101/readme-template.md)
 
 ## Scripts
 
