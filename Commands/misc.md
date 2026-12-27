@@ -4,8 +4,8 @@
 
 ```shell
 diff -u \
-  --label a/xpdf/XRef.cc \
-  --label b/xpdf/XRef.cc \
+  --label a/<filename> \
+  --label b/<filename> \
   <path to original file> \
   <path to modified file> \
   > <patch file name>.patch
