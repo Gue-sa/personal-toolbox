@@ -6,9 +6,9 @@ Kind of a cheatsheet. These are useful for me, maybe they will be for you too.
 
 Some templates to get a head start.
 
-### Fuzzing101
+### AFL++
 
-- [README.md template](Templates/Fuzzing101/readme-template.md)
+- [README.md template](Templates/afl++/readme-template.md), made for presenting the results of a fuzzing session.
 
 ## Scripts
 
